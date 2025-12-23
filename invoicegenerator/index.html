@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <h2>Invoice Generator</h2>
+    </header>
+
+    <div class="container">
+        <form class="form">
+
+            <!-- Customer Details -->
+            <div class="section">
+                <h3>Customer Details</h3>
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">  
+                </div>
+
+                <div class="input-group">
+                    <label for="mobile">Mobile No.</label>
+                    <input type="text" id="mobile" placeholder="Enter phone number">  
+                </div>
+
+                <div class="input-group">
+                    <label for="invoice">Invoice No.</label>
+                    <input type="text" id="invoice" placeholder="Enter invoice number">  
+                </div>
+            </div>
+
+            <!-- Product Details -->
+
+            <div class="section">
+                <h3>Product Details</h3>
+
+                <div class="row">
+                    <div class="input-group half">
+                        <label for="productname">Product Name</label>
+                        <input type="text" id="pname" placeholder="Product name">
+                    </div>
+
+                     <div class="input-group half">
+                        <label for="producttype">Product Type</label>
+                        <input type="text" id="ptype" placeholder="Product type">
+                    </div>
+                </div>
+                <div class="row">
+
+                     <div class="input-group half">
+                        <label for="qty">Quantity</label>
+                        <input type="text" id="qty" placeholder="Qty">
+                    </div>
+
+                     <div class="input-group half">
+                        <label for="price">Price</label>
+                        <input type="text" id="price" placeholder="Price">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tax Details -->
+             <div class="section">
+                <h3>Tax & Total</h3>
+
+                <div class="row">
+                    <div class="input-group half">
+                        <label for="">SGST(%)</label>
+                        <input type="text" id="sgst">
+                    </div>
+                    <div class="input-group half">
+                        <label for="">CGST(%)</label>
+                        <input type="text" id="cgst">
+                    </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="" >Total Amount</label>
+                        <input type="text" id="total">
+                    </div>
+                
+             </div>
+
+             <button class="btn" onclick="downloadPDF()">Generate Invoice</button>
+            </form>
+    </div>
+    
+</body>
+</html>
